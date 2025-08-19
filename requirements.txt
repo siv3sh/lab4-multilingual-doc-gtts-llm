@@ -1,0 +1,17 @@
+streamlit
+pdfplumber
+gTTS
+pyttsx3
+SpeechRecognition
+requests
+pandas
+torch
+transformers
+pytesseract
+Pillow
+python-dotenv
+pydub
+numpy
+tqdm
+sentencepiece
+protobuf
